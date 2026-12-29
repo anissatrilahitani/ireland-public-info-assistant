@@ -149,11 +149,20 @@ PAGE_CSS = """
     background: #e7f1ef;
     color: var(--navy);
     border: 0;
-    white-space: normal;
+    white-space: normal !important;
     text-align: left;
-    height: auto;
+    height: auto !important;
     min-height: 0;
     padding: 8px 10px;
+    overflow: visible !important;
+  }
+
+  div[data-testid="stButton"] button[kind="secondary"] .stMarkdownEllipsis,
+  div[data-testid="stButton"] button[kind="secondary"] .stMarkdownEllipsis p {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    height: auto !important;
   }
 
   .status {
