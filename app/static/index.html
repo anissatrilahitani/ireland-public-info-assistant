@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ireland Public Information Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow">Grounded retrieval portfolio · Anissa Tri Lahitani</p>
+      <h1>Ireland Public Information Assistant</h1>
+      <p class="lede">Can a staff member get a cited answer on Irish employment leave and pay, and will the tool refuse when the saved pages do not support the question?</p>
+    </div>
+    <div class="decision">
+      <p class="label">Selected method</p>
+      <p class="threshold" id="method-name">Loading…</p>
+      <p class="decision-note" id="decision-note">The method and refusal threshold were chosen on the validation questions.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="notice">
+      This tool quotes saved Citizens Information pages. It is not legal advice, and it does not replace the Workplace Relations Commission or a qualified adviser.
+    </section>
+
+    <section class="ask-grid">
+      <div class="panel">
+        <h2>Ask a question</h2>
+        <p class="section-note">The answer is a quote from one saved page. If the pages do not support the question, the tool refuses.</p>
+        <form id="ask-form">
+          <label for="question">Question</label>
+          <textarea id="question" name="question" rows="4" maxlength="400" placeholder="For example: How many weeks of annual leave are most employees entitled to?"></textarea>
+          <button type="submit" id="ask-button">Get a cited answer</button>
+        </form>
+        <div class="examples" id="examples"></div>
+      </div>
+
+      <div class="panel" id="answer-panel">
+        <h2>Answer</h2>
+        <p class="section-note" id="answer-empty">Ask a question to see the quote, the source page, and the sections that were considered.</p>
+        <div id="answer-body" hidden>
+          <p class="status" id="answer-status"></p>
+          <blockquote id="answer-quote"></blockquote>
+          <p id="answer-reason" class="reason"></p>
+          <dl class="meta" id="answer-meta"></dl>
+          <h3>Sections considered</h3>
+          <ul id="candidate-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Evaluation</h2>
+      <p class="section-note">Validation chose the method. The held-out test set and the later challenge set were scored after that choice. These question sets are small and hand-written from the same pages.</p>
+      <section class="kpis" id="kpis"></section>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Test accuracy</th>
+              <th>Answerable correct</th>
+              <th>Unsupported questions refused</th>
+              <th>False answers</th>
+              <th>Threshold</th>
+            </tr>
+          </thead>
+          <tbody id="comparison-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Saved pages</h2>
+      <p class="section-note" id="corpus-note">Citizens Information employment pages saved for this project.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Page</th>
+              <th>Page updated</th>
+              <th>Sections</th>
+            </tr>
+          </thead>
+          <tbody id="corpus-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

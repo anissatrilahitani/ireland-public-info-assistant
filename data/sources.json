@@ -1,0 +1,62 @@
+[
+  {
+    "id": "annual-leave",
+    "title": "Annual leave",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/annual-leave/"
+  },
+  {
+    "id": "public-holidays",
+    "title": "Public holidays",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/public-holidays/"
+  },
+  {
+    "id": "sick-leave",
+    "title": "Sick leave and sick pay",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/sick-leave-and-sick-pay/"
+  },
+  {
+    "id": "minimum-wage",
+    "title": "Minimum wage",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/pay-and-employment/minimum-wage/"
+  },
+  {
+    "id": "maternity-leave",
+    "title": "Maternity leave",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/maternity-leave/"
+  },
+  {
+    "id": "paternity-leave",
+    "title": "Paternity leave",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/paternity-leave/"
+  },
+  {
+    "id": "parental-leave",
+    "title": "Parental leave",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/parental-leave/"
+  },
+  {
+    "id": "parents-leave",
+    "title": "Parent's leave",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/parents-leave/"
+  },
+  {
+    "id": "adoptive-leave",
+    "title": "Adoptive leave",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/adoptive-leave/"
+  },
+  {
+    "id": "carers-leave",
+    "title": "Carer's leave",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/carers-leave/"
+  },
+  {
+    "id": "domestic-violence-leave",
+    "title": "Domestic violence leave",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/domestic-violence-leave/"
+  },
+  {
+    "id": "employee-rights",
+    "title": "Employees' rights and entitlements",
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/employment-rights-and-duties/employee-rights-and-entitlements/"
+  }
+]

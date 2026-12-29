@@ -1,0 +1,10 @@
+[
+  {"id": "c1", "answerable": true, "question": "If I work part-time, how is annual leave usually calculated?", "page_id": "annual-leave", "must_include": ["8%"]},
+  {"id": "c2", "answerable": true, "question": "How much written notice should I give before parental leave starts?", "page_id": "parental-leave", "must_include": ["6 weeks"]},
+  {"id": "c3", "answerable": true, "question": "Does my employer have to pay me while I am on maternity leave?", "page_id": "maternity-leave", "must_include": ["do not have to pay"]},
+  {"id": "c4", "answerable": true, "question": "Am I entitled to a paid day off on Saint Patrick's Day if I work full time?", "page_id": "public-holidays", "must_include": ["Full-time"]},
+  {"id": "c5", "answerable": true, "question": "Is parental leave paid?", "page_id": "parental-leave", "must_include": ["unpaid"]},
+  {"id": "c6", "answerable": false, "question": "How many days of annual leave do employees get in Germany?"},
+  {"id": "c7", "answerable": false, "question": "What is the USC rate on a salary of 45000 euro?"},
+  {"id": "c8", "answerable": true, "question": "Can I carry unused annual leave into the next leave year?", "page_id": "annual-leave", "must_include": ["leave year"]}
+]
