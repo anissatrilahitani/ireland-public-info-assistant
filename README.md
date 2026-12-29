@@ -53,6 +53,10 @@ BM25 answered a Leap card price question from a minimum-wage page, and it missed
 
 ## Run
 
+The public demo is at [https://ireland-public-info-assistant.streamlit.app](https://ireland-public-info-assistant.streamlit.app).
+
+To run it locally:
+
 ```powershell
 python -m pip install -r requirements.txt
 python scripts/build_corpus.py
@@ -60,7 +64,7 @@ python scripts/evaluate.py
 python -m streamlit run streamlit_app.py
 ```
 
-The public demo is the Streamlit app. The same answers are also available from the FastAPI page:
+The same answers are also available from the FastAPI page:
 
 ```powershell
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8767
