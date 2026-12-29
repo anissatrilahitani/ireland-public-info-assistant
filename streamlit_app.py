@@ -51,9 +51,20 @@ PAGE_CSS = """
     display: none !important;
   }
 
+  [data-testid="stAppViewContainer"] > .main,
+  [data-testid="stMain"],
+  [data-testid="stMainBlockContainer"],
   .block-container {
-    max-width: 1120px;
-    padding: 0 0 48px;
+    max-width: 100% !important;
+    width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  [data-testid="stMainBlockContainer"],
+  .block-container {
+    padding-bottom: 48px !important;
   }
 
   .hero {
